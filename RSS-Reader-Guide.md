@@ -1,5 +1,3 @@
-# RSS Reader Guide
-
 ## What is LangTek?
 
 LangTek is an innovative RSS reader designed to bridge Spanish and English through immersive reading. The app translates Spanish RSS feeds into English with word-by-word translations alongside optional contextual translations, allowing you to learn naturally by reading content that interests you. With built-in AI conversation practice, text-to-speech support, and intelligent grammar explanations, LangTek transforms everyday news and articles into powerful language learning opportunities.
@@ -113,14 +111,6 @@ LangTek is an innovative RSS reader designed to bridge Spanish and English throu
 - Check device volume settings
 - Verify TTS language packs are installed on your device
 - Go to device Settings > Language & Input > Text-to-Speech
-
----
-
-## Support
-
-For questions, feedback, or feature requests, contact us at:
-- **Email**: support@decyphertek.com
-- **Website**: [decyphertek.com](https://decyphertek.com)
 
 ---
 
