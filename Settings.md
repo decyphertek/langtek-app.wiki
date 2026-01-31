@@ -61,6 +61,9 @@ Settings → Saved Items
 ### Documentation
 Access this wiki for help and guides.
 
+### Privacy Statement
+View our comprehensive privacy policy and data handling practices.
+
 ### Bug Report
 Report issues or suggest improvements via GitHub Issues.
 
